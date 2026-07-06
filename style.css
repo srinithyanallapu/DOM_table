@@ -1,0 +1,32 @@
+#table {
+  border-collapse: collapse;
+  border: 2px solid black;
+  width: 100%;
+}
+#img {
+  height: 100px;
+  width: 150px;
+  /* background-color:black; */
+  size: 100%;
+  justify-content: center;
+}
+#row {
+  border: 1px solid black;
+  padding: 10px;
+}
+#title {
+  text-align: center;
+  font-size: 20px;
+}
+#price {
+  text-align: center;
+  font-size: 20px;
+  width: 150px;
+}
+th,
+td {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+  background-color: lightgray;
+}
